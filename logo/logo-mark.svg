@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="566" height="566" viewBox="16 -2 566 566" role="img" aria-label="Карандаш в академической шапочке">
+<defs>
+    <linearGradient id="gold0" gradientUnits="userSpaceOnUse" x1="32" y1="488" x2="103.5" y2="416.5">
+      <stop offset="0" stop-color="#e8c521"/>
+      <stop offset="0.4" stop-color="#efdf1b"/>
+      <stop offset="0.72" stop-color="#f1e319"/>
+      <stop offset="1" stop-color="#f4eb16"/>
+    </linearGradient>
+    <linearGradient id="gold1" gradientUnits="userSpaceOnUse" x1="96" y1="371" x2="334" y2="149">
+      <stop offset="0" stop-color="#e0ad20"/>
+      <stop offset="0.06" stop-color="#e0ad20"/>
+      <stop offset="0.4" stop-color="#efdb1c"/>
+      <stop offset="0.5" stop-color="#f0e01b"/>
+      <stop offset="0.65" stop-color="#f3e617"/>
+      <stop offset="0.94" stop-color="#f8f512"/>
+      <stop offset="1" stop-color="#f8f512"/>
+    </linearGradient>
+    <linearGradient id="gold2" gradientUnits="userSpaceOnUse" x1="141" y1="433" x2="396" y2="178">
+      <stop offset="0" stop-color="#e0ad20"/>
+      <stop offset="0.06" stop-color="#e0ad20"/>
+      <stop offset="0.4" stop-color="#efdb1c"/>
+      <stop offset="0.5" stop-color="#f0e01b"/>
+      <stop offset="0.65" stop-color="#f3e617"/>
+      <stop offset="0.94" stop-color="#f8f512"/>
+      <stop offset="1" stop-color="#f8f512"/>
+    </linearGradient>
+    <linearGradient id="gold3" gradientUnits="userSpaceOnUse" x1="213" y1="473" x2="425" y2="238">
+      <stop offset="0" stop-color="#e0ad20"/>
+      <stop offset="0.06" stop-color="#e0ad20"/>
+      <stop offset="0.4" stop-color="#efdb1c"/>
+      <stop offset="0.5" stop-color="#f0e01b"/>
+      <stop offset="0.65" stop-color="#f3e617"/>
+      <stop offset="0.94" stop-color="#f8f512"/>
+      <stop offset="1" stop-color="#f8f512"/>
+    </linearGradient>
+</defs>
+<g id="symbol">
+    <path fill="url(#gold0)" d="M101.574 417.046 111.45 464.881 161.6 473.989V518.787L89.416 541.556L32.435 487.651L56.746 417.813L101.574 417.046Z" stroke="#000" stroke-opacity=".44" stroke-width=".76"/>
+    <path fill="url(#gold1)" d="M74.98 391.232 323.435 139.166 349.268 147.519 104.613 389.716 74.98 391.232Z" stroke="#000" stroke-opacity=".44" stroke-width=".76"/>
+    <path fill="url(#gold2)" d="M375.856 160.426 417.647 201.425 166.915 449.691 131.961 442.105 125.892 407.938 375.856 160.426Z" stroke="#000" stroke-opacity=".44" stroke-width=".76"/>
+    <path fill="url(#gold3)" d="M434.359 253.814 190.471 498.287 187.433 465.642 429.799 225.723 434.359 253.814Z" stroke="#000" stroke-opacity=".44" stroke-width=".76"/>
+    <path fill="#aaaaaa" d="M335.588 128.913 348.507 120.944C415.911 137.896 447.763 176.887 456.4 230.277L449.179 241.278C438.656 178.567 399.802 142.022 335.588 128.913Z"/>
+    <path fill="black" d="M409.665 0.981 519.841 47.678 580.621 153.589 539.943 135.606 514.129 215.848 492.102 216.609C492.102 216.609 528.055 146.557 534.735 133.31L517.928 125.875L489.812 178.265 441 138.5 392.569 95.13L444.612 63.617L409.665 0.981Z"/>
+    <path fill="#bb0127" d="M489.812 178.265C484.667 193.902 475.458 198.519 461.897 196.11C451.192 156.961 421.641 135.411 381.542 120.567C376.699 109.245 379.177 100.376 392.569 95.13Z"/>
+    <path fill="black" d="M36.479 515.069 68.772 548.482 18.251 560.244 20.515 506.527 26.396 507.66 25.66 541.883 36.479 515.069Z"/>
+</g>
+</svg>

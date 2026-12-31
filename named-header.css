@@ -1,0 +1,11 @@
+header .brand {
+  gap: 11px;
+  font-size: 24px;
+  font-weight: 780;
+  letter-spacing: -.042em;
+  line-height: 1;
+}
+
+header .brand span {
+  text-align: left;
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Репетитор Кубани · Варианты знака</title>
+<style>
+@font-face{font-family:Onest;src:url(../assets/fonts/onest-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:Onest;src:url(../assets/fonts/onest-cyrillic-wght-normal.woff2);font-weight:100 900;unicode-range:U+0400-052F}
+*{box-sizing:border-box}
+body{background:#eff3fa;color:#13192a;font:500 17px/1.35 Onest,Arial,sans-serif;letter-spacing:-.02em;margin:0}
+main{width:1200px;margin:0 auto;padding:36px 0}
+h1,h2,p{margin:0}
+h1,h2{font-size:32px;letter-spacing:-.045em;font-weight:730}
+.caption{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.caption p{color:#53617b;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{background:white;border-radius:22px;padding:24px 30px}
+article.dark{background:#13192a;color:white}
+.lockup{display:flex;align-items:center;justify-content:center;gap:18px;font-size:42px;font-weight:780;line-height:1;letter-spacing:-.042em;height:176px}
+.lockup img{width:98px;height:98px}
+.label{display:flex;align-items:center;justify-content:space-between}
+a{color:#254fec;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+.dark a{color:#a7c7ff}
+.label a{font-size:15px}
+.options{display:flex;gap:18px}
+.options a{display:flex;gap:18px;align-items:center;padding:20px 24px;border-radius:20px;background:white;flex:1}
+.options strong{display:block;color:#13192a;font-size:21px;font-weight:680;letter-spacing:-.035em}
+.options small{color:#53617b;font-size:15px}
+.options b{margin-left:auto;font-size:24px}
+#marks{margin-top:32px}
+#marks article{padding-top:16px}
+section{padding:5px 0}
+</style>
+</head>
+<body>
+<main>
+ <section>
+  <div class="caption"><h1>Шапка главной страницы</h1><p>1440 пикселей</p></div>
+  <div class="options">
+   <a href="../index.html"><img width="56" height="56" src="circle-mark.svg" alt=""><span><strong>Синяя подложка</strong><small>Основной вариант</small></span><b>↗</b></a>
+   <a href="../gradient-header.html"><img width="56" height="56" src="logo-mark.svg" alt=""><span><strong>Градиент</strong><small>Второй вариант</small></span><b>↗</b></a>
+  </div>
+ </section>
+ <section id="marks">
+  <div class="caption"><h2>Знак с синей подложкой</h2><p>Светлый и тёмный фон</p></div>
+  <div class="grid">
+   <article>
+    <div class="lockup"><img src="circle-mark.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="label">Основной вариант<a href="circle-mark.svg">Открыть SVG →</a></div>
+   </article>
+   <article class="dark">
+    <div class="lockup"><img src="circle-inverse.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="label">Инверсия для тёмного фона<a href="circle-inverse.svg">Открыть SVG →</a></div>
+   </article>
+   <article>
+    <div class="lockup" style="color:#000"><img src="circle-black.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="label">Монохром для светлого фона<a href="circle-black.svg">Открыть SVG →</a></div>
+   </article>
+   <article class="dark">
+    <div class="lockup"><img src="circle-white.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="label">Монохром для тёмного фона<a href="circle-white.svg">Открыть SVG →</a></div>
+   </article>
+  </div>
+ </section>
+</main>
+</body>
+</html>
