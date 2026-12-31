@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="574" viewBox="0 0 700 574" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+   <filter id="pen" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency=".072" numOctaves="3" seed="12" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.6" xChannelSelector="R" yChannelSelector="G"/>
+   </filter>
+ </defs>
+ <g filter="url(#pen)">
+  <!-- Белая линия вокруг фигуры -->
+  <path d="M92 344C-32 463 240 475 465 388C573 346 669 269 633 243Q621 235 595 238" stroke="white" stroke-width="5"/>
+  <path d="M586 225Q623 215 643 231" stroke="white" stroke-width="3"/>
+  <!-- Бумажный самолёт -->
+  <g stroke="#ffffff">
+   <path d="M15 242C104 231 114 157 76 162C38 167 72 268 159 130" stroke-width="3" stroke-dasharray="7 10"/>
+   <g transform="translate(96 47) rotate(-8 61 46)" stroke-width="3.6" stroke="#103f30">
+    <path d="M4 23L121 3L69 96L51 56L26 71L30 41Z" fill="white"/>
+    <path d="M30 41L117 5L51 56L26 71Z" fill="#8dd9b3"/>
+    <path d="M26 71L43 52L119 4M44 52L51 56M9 25L31 43"/>
+   </g>
+  </g>
+  <!-- Отметка -->
+  <g transform="translate(502 48) rotate(13 64 63)" stroke="#ffe085">
+   <path d="M62 30Q53 32 34 31L31 58Q50 46 58 61C66 81 37 96 24 83M72 54L106 47M86 34L88 67" stroke-width="5.6"/>
+   <path d="M84 9C33 -12 -15 53 11 89C38 127 119 95 120 47C121 17 89 6 54 15" stroke-width="3.7"/>
+   <path d="M91 96L53 125L104 106" stroke-width="3.4"/>
+  </g>
+  <!-- Звезда -->
+  <g transform="translate(42 277) rotate(-17 53 49)">
+   <path d="M51 3L66 34L103 38L76 62L82 98L50 81L18 98L24 62L0 36L35 33Z" fill="#ffcc31" stroke="white" stroke-width="13"/>
+   <path d="M51 3L66 34L103 38L76 62L82 98L50 81L18 98L24 62L0 36L35 33Z" fill="#ffdc25" stroke="#123f31" stroke-width="3.2"/>
+   <path d="M42 46L41 54M59 46L58 54M39 61Q48 74 61 61" stroke="#123f31" stroke-width="4"/>
+  </g>
+  <path d="M227 92l-19 -13M240 79l-9 -24M254 75l4 -12" stroke="#ffca50" stroke-width="6"/>
+  <path d="M588 355l34 -10M599 374l40 7M602 397l22 10" stroke="#ffce57" stroke-width="5"/>
+  <path d="M186 221Q193 200 195 193Q195 217 213 222Q193 224 191 243Q188 224 172 222Z" stroke="#cdf9d8" stroke-width="3.5"/>
+  <path d="M560 203l4 -13l5 13l11 4l-11 4l-6 14l-2 -13l-12 -4Z" fill="#ffca09" stroke="#ffca09" stroke-width="3"/>
+ </g>
+</svg>

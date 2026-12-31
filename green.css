@@ -1,0 +1,29 @@
+/* Цвета первого экрана и кнопок из темы ronin для October CMS. */
+:root {
+  --accent: #217851;
+  --gold: #eeac22;
+  --ink: #122e25;
+  --text: #334e44;
+  --muted: #50665d;
+  --tint: #e6f5eb;
+  --line: #d8e6df;
+}
+.contact small, .subjects span, th, .detail small { color: var(--muted); }
+.call, .primary { color: var(--ink); background: var(--gold); }
+.call:hover, .primary:hover { color: var(--ink); background: #ffc248; }
+.hero { background: var(--accent); color: white; }
+.picture .grid {
+  background-image: linear-gradient(#ffffff1a 1px, transparent 1px),
+                    linear-gradient(90deg, #ffffff1a 1px, transparent 1px);
+}
+.where, .where svg, .intro p, h1 span { color: white; }
+.where i { background: #9fdbbc; }
+.where:hover { color: white; text-decoration: underline; text-underline-offset: 4px; }
+.hero :focus-visible { outline-color: #ffda7e; }
+.secondary:hover, .cards button:hover { background: #d4efdd; }
+.exam { background: #dff4e8; }
+.study { background: #f0f5d9; }
+.tabs button { background: #f0f6f2; }
+.rate { background: var(--tint); }
+dialog::backdrop { background: #0c302480; }
+.detail input { border-color: #7a9a89; }

@@ -1,4 +1,4 @@
-header .brand {
+:is(header, footer) .brand {
   gap: 11px;
   font-size: 24px;
   font-weight: 780;
@@ -6,6 +6,6 @@ header .brand {
   line-height: 1;
 }
 
-header .brand span {
+:is(header, footer) .brand span {
   text-align: left;
 }
