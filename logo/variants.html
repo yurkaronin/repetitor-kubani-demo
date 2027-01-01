@@ -14,11 +14,11 @@ h1,h2,p{margin:0}
 h1,h2{font-size:32px;letter-spacing:-.045em;font-weight:730}
 .caption{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
 .caption p{color:#53617b;font-size:16px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-article{background:white;border-radius:22px;padding:24px 30px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+article{background:white;border-radius:22px;padding:12px 20px 20px}
 article.dark{background:#13192a;color:white}
-.lockup{display:flex;align-items:center;justify-content:center;gap:18px;font-size:42px;font-weight:780;line-height:1;letter-spacing:-.042em;height:176px}
-.lockup img{width:98px;height:98px}
+.lockup{display:flex;align-items:center;justify-content:center;gap:12px;font-size:32px;font-weight:780;line-height:1;letter-spacing:-.042em;height:164px}
+.lockup img{width:74px;height:74px}
 .label{display:flex;align-items:center;justify-content:space-between}
 a{color:#254fec;text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -40,7 +40,8 @@ a:hover{text-decoration:underline;text-underline-offset:4px}
 .options small{color:#53617b;font-size:15px}
 .options b{margin-left:auto;font-size:24px}
 #marks{margin-top:32px}
-#marks article{padding-top:16px}
+.mono{color:#000}
+.dark .mono{color:#fff}
 section{padding:5px 0}
 </style>
 </head>
@@ -59,23 +60,39 @@ section{padding:5px 0}
   </div>
  </section>
  <section id="marks">
-  <div class="caption"><h2>Знак с синей подложкой</h2><p>Светлый и тёмный фон</p></div>
+  <div class="caption"><h2>Подложки логотипа</h2><p>Светлый и тёмный фон</p></div>
   <div class="grid">
    <article>
     <div class="lockup"><img src="circle-mark.svg" alt=""><span>Репетитор<br>Кубани</span></div>
-    <div class="label">Основной вариант<a href="circle-mark.svg">Открыть SVG →</a></div>
+    <div class="label">Синяя<a href="circle-mark.svg" aria-label="Открыть SVG. Синяя подложка, светлый фон">Открыть SVG →</a></div>
+   </article>
+   <article>
+    <div class="lockup"><img src="burgundy-mark.svg" alt=""><span>Репетитор<br>Кубани</span></div>
+    <div class="label">Бордовая<a href="burgundy-mark.svg" aria-label="Открыть SVG. Бордовая подложка, светлый фон">Открыть SVG →</a></div>
+   </article>
+   <article>
+    <div class="lockup"><img src="green-mark.svg" alt=""><span>Репетитор<br>Кубани</span></div>
+    <div class="label">Зелёная<a href="green-mark.svg" aria-label="Открыть SVG. Зелёная подложка, светлый фон">Открыть SVG →</a></div>
+   </article>
+   <article>
+    <div class="lockup mono"><img src="circle-black.svg" alt=""><span>Репетитор<br>Кубани</span></div>
+    <div class="label">Чёрная<a href="circle-black.svg" aria-label="Открыть SVG. Чёрная подложка, светлый фон">Открыть SVG →</a></div>
    </article>
    <article class="dark">
     <div class="lockup"><img src="circle-inverse.svg" alt=""><span>Репетитор<br>Кубани</span></div>
-    <div class="label">Инверсия для тёмного фона<a href="circle-inverse.svg">Открыть SVG →</a></div>
-   </article>
-   <article>
-    <div class="lockup" style="color:#000"><img src="circle-black.svg" alt=""><span>Репетитор<br>Кубани</span></div>
-    <div class="label">Монохром для светлого фона<a href="circle-black.svg">Открыть SVG →</a></div>
+    <div class="label">Синяя<a href="circle-inverse.svg" aria-label="Открыть SVG. Синяя подложка, тёмный фон">Открыть SVG →</a></div>
    </article>
    <article class="dark">
-    <div class="lockup"><img src="circle-white.svg" alt=""><span>Репетитор<br>Кубани</span></div>
-    <div class="label">Монохром для тёмного фона<a href="circle-white.svg">Открыть SVG →</a></div>
+    <div class="lockup"><img src="burgundy-inverse.svg" alt=""><span>Репетитор<br>Кубани</span></div>
+    <div class="label">Бордовая<a href="burgundy-inverse.svg" aria-label="Открыть SVG. Бордовая подложка, тёмный фон">Открыть SVG →</a></div>
+   </article>
+   <article class="dark">
+    <div class="lockup"><img src="green-inverse.svg" alt=""><span>Репетитор<br>Кубани</span></div>
+    <div class="label">Зелёная<a href="green-inverse.svg" aria-label="Открыть SVG. Зелёная подложка, тёмный фон">Открыть SVG →</a></div>
+   </article>
+   <article class="dark">
+    <div class="lockup mono"><img src="circle-white.svg" alt=""><span>Репетитор<br>Кубани</span></div>
+    <div class="label">Белая<a href="circle-white.svg" aria-label="Открыть SVG. Белая подложка, тёмный фон">Открыть SVG →</a></div>
    </article>
   </div>
  </section>
