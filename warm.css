@@ -1,0 +1,49 @@
+/* Синий остаётся в рисунках и ссылках. */
+:root {
+  --link: #2c58bf;
+  --gold: #ffc43c;
+  --muted: #6b5b59;
+  --line: #e9e1df;
+}
+.chocolate {
+  --ink: #351e19;
+  --accent: #773e27;
+  --tint: #fbefe4;
+  --text: #58433c;
+  --hero: #f9e9d9;
+  --grid: #9653351e;
+  --hero-ink: var(--ink);
+  --highlight: var(--accent);
+  --dot: #b08168;
+  --card: #f7e5d8;
+}
+.burgundy {
+  --ink: #321622;
+  --accent: #832444;
+  --tint: #fbeef1;
+  --text: #543c46;
+  --hero: var(--accent);
+  --grid: #ffffff19;
+  --hero-ink: white;
+  --highlight: #ffe6ac;
+  --dot: #ffbeca;
+  --card: #f9e2e8;
+}
+.contact small, .subjects span, th, .detail small { color: var(--muted); }
+.hero { background: var(--hero); color: var(--hero-ink); }
+.picture .grid {
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+}
+.where, .where svg, .intro p { color: var(--hero-ink); }
+.where i { background: var(--dot); }
+.where:hover { color: var(--hero-ink); text-decoration: underline; text-underline-offset: 4px; }
+h1 span { color: var(--highlight); }
+.call, .primary { color: var(--ink); background: var(--gold); }
+.call:hover, .primary:hover { color: var(--ink); background: #ffb117; }
+.more, .subjects svg, .detail a, .detail button { color: var(--link); }
+.exam { background: #e5eeff; }
+.study { background: var(--card); }
+.rate, .tabs button:not([aria-pressed=true]) { background: var(--tint); }
+.secondary:hover, .cards button:hover { background: #fff2d6; }
+dialog::backdrop { background: #27131b80; }

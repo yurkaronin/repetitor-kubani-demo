@@ -24,7 +24,18 @@ a{color:#254fec;text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:4px}
 .dark a{color:#a7c7ff}
 .label a{font-size:15px}
-.options{display:flex;gap:18px}
+.options{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.options .chocolate{background:#f9e9d9;color:#773e27}
+.options .burgundy{background:#832444;color:white}
+.options .green{background:#217851;color:white}
+.options .chocolate,.options .burgundy,.options .green{box-shadow:inset 0 0 0 1px #0000000c}
+.options :is(.burgundy,.green) :is(strong,small){color:white}
+.options :is(.chocolate,.burgundy,.green) img{border-radius:50%;background:white;box-shadow:0 0 0 5px white}
+.options .previous{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.options .previous a{padding:10px 24px}
+.options .previous img{width:44px;height:44px}
+.options a:hover{box-shadow:0 0 0 2px #254fec}
+
 .options a{display:flex;gap:18px;align-items:center;padding:20px 24px;border-radius:20px;background:white;flex:1}
 .options strong{display:block;color:#13192a;font-size:21px;font-weight:680;letter-spacing:-.035em}
 .options small{color:#53617b;font-size:15px}
@@ -39,28 +50,32 @@ section{padding:5px 0}
  <section>
   <div class="caption"><h1>Варианты главной страницы</h1><p>1440 пикселей</p></div>
   <div class="options">
-   <a href="../index.html"><img width="56" height="56" src="circle-mark.svg" alt=""><span><strong>Синяя подложка</strong><small>Основной вариант</small></span><b>↗</b></a>
-   <a href="../gradient-header.html"><img width="56" height="56" src="logo-mark.svg" alt=""><span><strong>Градиент</strong><small>Второй вариант</small></span><b>↗</b></a>
-   <a href="../green.html"><img width="56" height="56" src="green-mark.svg" alt=""><span><strong>Зелёная палитра</strong><small>Третий вариант</small></span><b>↗</b></a>
+   <a class="chocolate" href="../chocolate.html"><img width="56" height="56" src="chocolate-mark.svg" alt=""><span><strong>Шоколад</strong><small>Светлый фон</small></span><b>↗</b></a>
+   <a class="burgundy" href="../burgundy.html"><img width="56" height="56" src="burgundy-mark.svg" alt=""><span><strong>Бордо</strong><small>Насыщенный фон</small></span><b>↗</b></a>
+   <a class="green" href="../green.html"><img width="56" height="56" src="green-mark.svg" alt=""><span><strong>Зелёный</strong><small>Цвета прежнего сайта</small></span><b>↗</b></a>
+   <div class="previous">
+    <a href="../index.html"><img src="circle-mark.svg" alt=""><strong>Синий · знак на подложке</strong><b>↗</b></a>
+    <a href="../gradient-header.html"><img src="logo-mark.svg" alt=""><strong>Синий · знак с градиентом</strong><b>↗</b></a>
+   </div>
   </div>
  </section>
  <section id="marks">
   <div class="caption"><h2>Знак с синей подложкой</h2><p>Светлый и тёмный фон</p></div>
   <div class="grid">
    <article>
-    <div class="lockup"><img src="circle-mark.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="lockup"><img src="circle-mark.svg" alt=""><span>Репетитор<br>Кубани</span></div>
     <div class="label">Основной вариант<a href="circle-mark.svg">Открыть SVG →</a></div>
    </article>
    <article class="dark">
-    <div class="lockup"><img src="circle-inverse.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="lockup"><img src="circle-inverse.svg" alt=""><span>Репетитор<br>Кубани</span></div>
     <div class="label">Инверсия для тёмного фона<a href="circle-inverse.svg">Открыть SVG →</a></div>
    </article>
    <article>
-    <div class="lockup" style="color:#000"><img src="circle-black.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="lockup" style="color:#000"><img src="circle-black.svg" alt=""><span>Репетитор<br>Кубани</span></div>
     <div class="label">Монохром для светлого фона<a href="circle-black.svg">Открыть SVG →</a></div>
    </article>
    <article class="dark">
-    <div class="lockup"><img src="circle-white.svg" alt=""><span>Репетитор<br>кубани</span></div>
+    <div class="lockup"><img src="circle-white.svg" alt=""><span>Репетитор<br>Кубани</span></div>
     <div class="label">Монохром для тёмного фона<a href="circle-white.svg">Открыть SVG →</a></div>
    </article>
   </div>

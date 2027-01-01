@@ -105,6 +105,9 @@ td:last-child,th:last-child{text-align:right}
 .locations>div>div{position:relative;padding-left:44px}
 .locations svg{position:absolute;left:0;top:0;width:29px;height:29px;color:var(--accent)}
 .locations h3{font-size:24px;margin-bottom:8px}
+.locations a{margin-top:8px;font-size:19px;font-weight:650;color:var(--accent)}
+.locations a:hover{text-decoration:underline;text-underline-offset:4px}
+.abroad button{padding-inline:12px;white-space:nowrap}
 footer.wrap{justify-content:space-between;border-top:1px solid var(--line);height:174px}
 dialog{border:none;border-radius:28px;padding:46px;width:570px;max-height:80vh;color:inherit}
 dialog::backdrop{background:#101f4480}

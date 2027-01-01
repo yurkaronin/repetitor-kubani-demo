@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1440">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Репетитор Кубани · Главная · Шоколад · 1440</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="named-header.css">
+  <link rel="stylesheet" href="warm.css">
+  <script defer src="home.js"></script>
+</head>
+<body class="chocolate">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+ <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="phone" viewBox="0 0 24 24"><path d="m5 3 3-.5 2.4 5.7L8 10.5q2 4 5.5 5.5l2.4-2.4 5.6 2.5L21 19C17.9 27-3 6.7 5 3Z"/></symbol>
+ <symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header id="top">
+  <a class="brand" href="#top"><img src="logo/chocolate-mark.svg" alt="" width="56" height="56"><span>Репетитор<br>Кубани</span></a>
+  <nav aria-label="Основное меню">
+   <button data-panel="programs">Занятия <svg><use href="#chevron"/></svg></button>
+   <a href="#abroad">За рубежом</a>
+   <a href="#price">Цены</a>
+   <button data-panel="about">О центре <svg><use href="#chevron"/></svg></button>
+   <a href="#contacts">Контакты</a>
+  </nav>
+  <button class="search" aria-label="Поиск" data-panel="search"><svg><use href="#glass"/></svg></button>
+  <button class="contact" data-panel="phone"><span>+7 (918) 970-22-79</span><small>Звонки с 09:00 до 20:00</small></button>
+  <button class="call" data-panel="phone" aria-label="Обратный звонок"><svg><use href="#phone"/></svg></button>
+</header>
+<main>
+ <section class="hero">
+  <div class="picture" aria-hidden="true">
+    <div class="grid"></div>
+    <svg viewBox="0 0 700 574" class="paint"><path fill="#e7b795" d="M135 597C51 489 135 335 240 233C368 106 522 87 575 193C655 348 513 537 428 610Z"/></svg>
+    <img class="girl" alt="" src="assets/student.png">
+    <img class="notes" alt="" src="assets/notes.svg">
+  </div>
+  <div class="intro">
+   <a class="where" href="#contacts"><svg><use href="#pin"/></svg>Краснодар<i></i>Яблоновский<i></i>Онлайн по отдельным предметам</a>
+   <h1>Репетиторы<br>и подготовка к<br><span>ВПР, ОГЭ и ЕГЭ<svg viewBox="0 0 488 22" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffc43c" d="M1 17C35 4 314 -7 475 9L463 11L488 16Q248 3 6 22Z"/></svg></span></h1>
+   <p>Расскажите, что даётся трудно, и мы подберём<br>преподавателя. Или выберите программу сами.</p>
+   <div class="actions">
+     <button class="primary" data-panel="tutor">Подобрать репетитора <svg><use href="#arrow"/></svg></button>
+     <a class="secondary" href="#programs">Выбрать программу</a>
+   </div>
+  </div>
+ </section>
+ <section class="wrap goals" id="goals">
+  <div class="heading"><h2>Что важно сейчас?</h2><a class="more" href="#programs">Выбрать по возрасту <svg class="down"><use href="#arrow"/></svg></a></div>
+  <div class="cards">
+   <article class="exam">
+    <img src="assets/exam.svg" alt="">
+    <span>5–11-е классы</span>
+    <h3>Подготовиться<br>к ВПР, ОГЭ или ЕГЭ</h3>
+    <p>Разберём ошибки в пробной работе и&nbsp;решим, какие темы повторить.</p>
+    <div><button data-course="Подготовка к ВПР">ВПР</button><button data-course="Подготовка к ОГЭ">ОГЭ</button><button data-course="Подготовка к ЕГЭ">ЕГЭ</button></div>
+   </article>
+   <article class="abroad" id="abroad">
+    <img src="assets/world.svg" alt="">
+    <span>Учёба и поездки</span>
+    <h3>Выбрать страну<br>для учёбы</h3>
+    <p>Компания «Репетитор Кубани» поможет сравнить программы по языку обучения и стоимости.</p>
+    <div><button data-panel="abroad">Учёба за рубежом</button><button data-panel="trip">Каникулы в Китае</button></div>
+   </article>
+   <article class="study">
+    <img src="assets/books.svg" alt="">
+    <span>1–11-е классы</span>
+    <h3>Подтянуть<br>школьные предметы</h3>
+    <p>Разберём сложную тему, наверстаем пропущенное перед контрольной.</p>
+    <div><button data-panel="tutor">Подобрать репетитора <svg><use href="#arrow"/></svg></button></div>
+   </article>
+  </div>
+ </section>
+ <section class="wrap ages" id="programs">
+  <div class="heading"><h2>Занятия по возрасту</h2><button class="more" data-panel="catalog">Все 13 программ <svg><use href="#arrow"/></svg></button></div>
+  <div class="tabs" aria-label="Возраст ученика">
+   <button>До школы</button><button>1–4-е классы</button><button>5–8-е классы</button><button>9-й класс</button><button>10–11-е классы</button>
+  </div>
+  <div class="subjects" aria-live="polite"></div>
+ </section>
+ <section id="price" class="wrap rate">
+   <div>
+    <span class="hand">2026/2027 учебный год</span>
+    <h2>Сколько стоит<br>занятие?</h2>
+    <p>Первое занятие и консультации платные. Цены для пар и групп уточните в центре.</p>
+   </div>
+   <div class="table">
+    <h3>Индивидуально <span>60 минут</span></h3>
+    <table><thead><tr><th>Класс</th><th>Разово</th><th>По абонементу</th></tr></thead>
+    <tbody><tr><td>1–7-е классы</td><td>1 300 ₽</td><td>1 200 ₽</td></tr>
+    <tr><td>8–11-е классы</td><td>1 500 ₽</td><td>1 400 ₽</td></tr></tbody></table>
+   </div>
+ </section>
+ <section class="wrap locations" id="contacts">
+   <h2>Где проходят занятия</h2>
+   <div>
+    <div><svg><use href="#pin"/></svg><h3>Краснодар</h3><p>ул. Красноармейская, 50</p><a href="tel:+79189702279">+7 (918) 970-22-79</a></div>
+    <div><svg><use href="#pin"/></svg><h3>Филиал в Яблоновском</h3><p>ул. Луговая, 7А</p><a href="tel:+79892883788">+7 (989) 288-37-88</a></div>
+    <div><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg><h3>Онлайн</h3><p>По отдельным школьным предметам</p></div>
+   </div>
+ </section>
+</main>
+<footer class="wrap">
+ <a class="brand" href="#top"><img src="logo/chocolate-mark.svg" alt="" width="56" height="56"><span>Репетитор<br>Кубани</span></a>
+ <span>repetitor-kubani@mail.ru</span>
+ <button class="contact" data-panel="phone"><span>+7 (918) 970-22-79</span><small>Звонки с 09:00 до 20:00</small></button>
+ <button class="primary" data-panel="tutor">Подобрать репетитора <svg><use href="#arrow"/></svg></button>
+</footer>
+<dialog aria-labelledby="modal-heading">
+ <button class="close" aria-label="Закрыть">×</button>
+ <h2 id="modal-heading"></h2>
+ <div class="detail"></div>
+</dialog>
+</body>
+</html>
